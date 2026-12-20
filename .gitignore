@@ -1,0 +1,6 @@
+# Repositório público. Liberar apenas documentos revisados.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/*.md
